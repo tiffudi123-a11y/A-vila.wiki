@@ -8,7 +8,7 @@
 
 
 
-**O Protagonista:**
+**Personagens:** 
 
 
 
@@ -18,7 +18,7 @@
 * **XP e level Upgrade:** coleta de gemas dropadas pelos inimigos mortos aumenta o XP, ao encher a barra, o jogo pausa, expõe um menu e oferece 3-4 escolhas de arma/upgrade.
 * **Evolução de armas:** cada arma pode evoluir para uma versão muito mais forte se atingir nível máximo e o jogador tiver um item passivo bem específico equipado. Isso cria decisões de build, como guardar slots para outros itens.
 * **Spawn de inimigos:** hordas aumentam em número e variedade ao longo do tempo, forçando adaptação constante.
-* **Timer de run:** define estruturam, por exemplo, chefes em minutagem específica, dá sensação de progresso dentro da run.
+* **Tempo da run:** define estruturam, por exemplo, chefes em minutagem específica, dá sensação de progresso dentro da run.
 
 3. **Mecânicas segundárias**
 
