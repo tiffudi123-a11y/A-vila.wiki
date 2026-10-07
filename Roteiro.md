@@ -1,0 +1,1 @@
+Os personagens presentes no jogo, são das tribos indígenas conhecidas como Tupinambás e Aimorés da época de 1500, onde eles lutam contra os portugueses em busca de expulsá-los. E pra fazer isso, eles usam dos poderes dos espíritos e da própria natureza para confrontar os invasores, e terem alguma chance contra seus armamentos. 
